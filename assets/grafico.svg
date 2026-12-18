@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="362" viewBox="0 0 720 362">
+<rect width="720" height="362" fill="#0b0f17"/>
+<text x="24" y="34" font-family="sans-serif" font-size="20" font-weight="bold" fill="#e8edf5">Days to first harvest</text>
+<text x="24" y="78" font-family="sans-serif" font-size="15" fill="#9fb0c7">basil</text>
+<rect x="170" y="56" width="134.2" height="34" rx="8" fill="#a78bfa"/>
+<text x="314.2" y="78" font-family="sans-serif" font-size="15" font-weight="bold" fill="#e8edf5">35</text>
+<text x="24" y="126" font-family="sans-serif" font-size="15" fill="#9fb0c7">parsley</text>
+<rect x="170" y="104" width="287.5" height="34" rx="8" fill="#a78bfa"/>
+<text x="467.5" y="126" font-family="sans-serif" font-size="15" font-weight="bold" fill="#e8edf5">75</text>
+<text x="24" y="174" font-family="sans-serif" font-size="15" fill="#9fb0c7">cilantro</text>
+<rect x="170" y="152" width="172.5" height="34" rx="8" fill="#a78bfa"/>
+<text x="352.5" y="174" font-family="sans-serif" font-size="15" font-weight="bold" fill="#e8edf5">45</text>
+<text x="24" y="222" font-family="sans-serif" font-size="15" fill="#9fb0c7">mint</text>
+<rect x="170" y="200" width="230.0" height="34" rx="8" fill="#a78bfa"/>
+<text x="410.0" y="222" font-family="sans-serif" font-size="15" font-weight="bold" fill="#e8edf5">60</text>
+<text x="24" y="270" font-family="sans-serif" font-size="15" fill="#9fb0c7">rosemary</text>
+<rect x="170" y="248" width="460.0" height="34" rx="8" fill="#a78bfa"/>
+<text x="640.0" y="270" font-family="sans-serif" font-size="15" font-weight="bold" fill="#e8edf5">120</text>
+<text x="24" y="318" font-family="sans-serif" font-size="15" fill="#9fb0c7">thyme</text>
+<rect x="170" y="296" width="345.0" height="34" rx="8" fill="#a78bfa"/>
+<text x="525.0" y="318" font-family="sans-serif" font-size="15" font-weight="bold" fill="#e8edf5">90</text>
+</svg>
